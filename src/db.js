@@ -1,17 +1,32 @@
 const fs = require('node:fs');
+const os = require('node:os');
 const path = require('node:path');
 const { DatabaseSync } = require('node:sqlite');
 
-const DEFAULT_DB_PATH = path.join(__dirname, '..', 'data', 'icast2027.db');
+const IS_SERVERLESS = Boolean(process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME);
+const DEFAULT_DB_PATH = IS_SERVERLESS
+  ? path.join(os.tmpdir(), 'icast2027.db')
+  : path.join(__dirname, '..', 'data', 'icast2027.db');
 
 function createDatabase(dbPath = process.env.DB_PATH || DEFAULT_DB_PATH) {
-  if (dbPath !== ':memory:') {
-    fs.mkdirSync(path.dirname(dbPath), { recursive: true });
+  let activePath = dbPath;
+  if (activePath !== ':memory:') {
+    try {
+      fs.mkdirSync(path.dirname(activePath), { recursive: true });
+    } catch {
+      activePath = path.join(os.tmpdir(), 'icast2027.db');
+      fs.mkdirSync(path.dirname(activePath), { recursive: true });
+    }
   }
 
-  const db = new DatabaseSync(dbPath);
-  if (dbPath !== ':memory:') {
-    db.exec('PRAGMA journal_mode = WAL;');
+  let db;
+  try {
+    db = new DatabaseSync(activePath);
+    if (activePath !== ':memory:') {
+      db.exec('PRAGMA journal_mode = WAL;');
+    }
+  } catch {
+    db = new DatabaseSync(':memory:');
   }
   db.exec('PRAGMA foreign_keys = ON;');
 

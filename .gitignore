@@ -4,3 +4,4 @@ data/*.db-shm
 uploads/*
 !uploads/.gitkeep
 node_modules/
+.vercel/

@@ -97,11 +97,18 @@ function sanitizePaperPublic(row) {
 }
 
 function createAppHandler({ db, rootDir, uploadsDir }) {
-  fs.mkdirSync(uploadsDir, { recursive: true });
+  let safeUploadsDir = uploadsDir;
+  try {
+    fs.mkdirSync(safeUploadsDir, { recursive: true });
+  } catch {
+    safeUploadsDir = path.join(require('node:os').tmpdir(), 'icast-uploads');
+    fs.mkdirSync(safeUploadsDir, { recursive: true });
+  }
 
   return async function handleRequest(req, res) {
     try {
-      const url = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
+      const rawUrl = req.headers['x-vercel-original-url'] || req.url;
+      const url = new URL(rawUrl, `http://${req.headers.host || 'localhost'}`);
       const pathname = decodeURIComponent(url.pathname);
       const method = req.method.toUpperCase();
 
@@ -509,7 +516,7 @@ function createAppHandler({ db, rootDir, uploadsDir }) {
             } else {
               savedFileName = path.basename(file.filename).replace(/[^a-zA-Z0-9._-]/g, '_');
               const uniqueName = `${Date.now()}-${crypto.randomBytes(4).toString('hex')}-${savedFileName}`;
-              savedFilePath = path.join(uploadsDir, uniqueName);
+              savedFilePath = path.join(safeUploadsDir, uniqueName);
               fs.writeFileSync(savedFilePath, file.data);
               savedFileSize = file.data.length;
             }

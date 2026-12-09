@@ -330,3 +330,38 @@ test('Full-stack API: conference, speakers, chairs, sessions, papers PDF upload,
     client.close();
   }
 });
+
+test('Vercel serverless entrypoint api/index.js handles requests under VERCEL=1', async () => {
+  const prevVercel = process.env.VERCEL;
+  const prevDb = process.env.DB_PATH;
+  process.env.VERCEL = '1';
+  process.env.DB_PATH = ':memory:';
+  try {
+    const vercelHandler = require('../api/index');
+    const req = new PassThrough();
+    req.method = 'GET';
+    req.url = '/api/speakers';
+    req.headers = { host: 'conference-six-gules.vercel.app' };
+
+    const chunks = [];
+    let statusCode = 200;
+    const res = new PassThrough();
+    res.writeHead = (code) => { statusCode = code; return res; };
+    res.setHeader = () => {};
+    res.on('data', (c) => chunks.push(Buffer.from(c)));
+    const done = new Promise((resolve) => res.on('finish', resolve));
+
+    req.end();
+    await vercelHandler(req, res);
+    await done;
+
+    assert.equal(statusCode, 200);
+    const speakers = JSON.parse(Buffer.concat(chunks).toString('utf8'));
+    assert.ok(speakers.length >= 6);
+  } finally {
+    if (prevVercel === undefined) delete process.env.VERCEL;
+    else process.env.VERCEL = prevVercel;
+    if (prevDb === undefined) delete process.env.DB_PATH;
+    else process.env.DB_PATH = prevDb;
+  }
+});
