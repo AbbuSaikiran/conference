@@ -1,175 +1,743 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ICAST 2027 · Call for papers, Hyderabad</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Hind:wght@400;500;600&family=Noto+Serif+Telugu:wght@700;900&display=swap">
-<style>
-:root{--haldi:#f3b41b;--ink:#16215b;--brick:#a8381f;--paper:#fffefb;--soft:#f6f2e7;--line:#16215b33;--txt:#1d1d2b;--mut:#585670;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--paper:#14172e;--soft:#1c2040;--txt:#eceaf7;--mut:#a9a7c4;--line:#f3b41b44;--ink:#f3b41b}}
-:root[data-theme="dark"]{color-scheme:dark;--paper:#14172e;--soft:#1c2040;--txt:#eceaf7;--mut:#a9a7c4;--line:#f3b41b44;--ink:#f3b41b}
-html{height:100%;scroll-padding-top:70px}*,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--txt);font:18px/1.7 Hind,system-ui,sans-serif;min-height:100%}
-h1,h2,h3{font-family:"Yatra One",Georgia,serif;font-weight:400;line-height:1.15;margin:0 0 .4em;color:var(--ink)}
-a{color:inherit}:focus-visible{outline:3px solid var(--brick);outline-offset:3px}
-.w{max-width:1040px;margin:0 auto;padding:0 22px}
-.ikat{height:14px;background:linear-gradient(135deg,var(--brick) 25%,transparent 25%) -7px 0,linear-gradient(225deg,var(--brick) 25%,transparent 25%) -7px 0,linear-gradient(315deg,var(--brick) 25%,transparent 25%),linear-gradient(45deg,var(--brick) 25%,transparent 25%);background-size:14px 14px;background-color:var(--ink)}
-header{background:var(--paper);position:sticky;top:0;z-index:9;border-bottom:2px solid var(--ink)}
-.bar{display:flex;align-items:center;justify-content:space-between;min-height:62px;gap:14px}
-.logo{font:400 1.3rem "Yatra One",serif;text-decoration:none;color:var(--ink)}
-nav{display:flex;gap:22px;align-items:center}
-nav a{text-decoration:none;font-weight:500;padding:4px 0;border-bottom:3px solid transparent}
-nav a:hover,nav a.on{border-color:var(--brick)}
-nav a.go{background:var(--ink);color:var(--paper);padding:8px 16px;border:0;box-shadow:3px 3px 0 var(--brick)}
-#bg{display:none;font:inherit;background:none;border:2px solid var(--ink);color:var(--ink);padding:5px 12px;cursor:pointer}
-@media(max-width:780px){#bg{display:block}nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--paper);flex-direction:column;align-items:flex-start;padding:14px 22px 20px;border-bottom:2px solid var(--ink)}nav.open{display:flex}}
-.hero{background:var(--haldi);color:#16215b;position:relative;overflow:hidden;border-bottom:2px solid #16215b}
-.big{position:absolute;left:-1%;bottom:-.28em;font:900 clamp(7rem,26vw,19rem)/1 "Noto Serif Telugu",serif;color:#16215b;opacity:.1;white-space:nowrap;pointer-events:none;user-select:none}
-.hero .w{position:relative;display:grid;grid-template-columns:1.35fr .65fr;gap:20px;padding-top:54px;padding-bottom:50px;align-items:end}
-.hero h1{font-size:clamp(2.2rem,6vw,4.1rem);color:#16215b;max-width:12em}
-.hero p{max-width:31em;font-size:1.15rem;margin:0 0 20px}
-.left{margin:0 0 12px;font-weight:600}
-.btn{display:inline-block;font:600 1rem Hind,sans-serif;border:2px solid #16215b;background:#16215b;color:#fffefb;padding:11px 22px;cursor:pointer;text-decoration:none;box-shadow:4px 4px 0 var(--brick);min-height:46px}
-.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--brick)}
-.btn.alt{background:transparent;color:inherit;box-shadow:none;border-color:currentColor}
-.hero .btn.alt{color:#16215b}
-.gate svg{width:100%;max-width:300px;display:block;margin-left:auto}
-@media(max-width:780px){.hero .w{grid-template-columns:1fr}.gate{display:none}}
-.sec{padding:56px 0}.sec.soft{background:var(--soft);border-block:2px solid var(--line)}
-h2{font-size:clamp(1.7rem,4vw,2.4rem)}
-.note{display:grid;grid-template-columns:150px 1fr;gap:28px;align-items:start}
-.note .stampbox{font:400 1.05rem "Yatra One",serif;color:var(--brick);border:3px double var(--brick);padding:12px;text-align:center;transform:rotate(-4deg);margin-top:6px}
-.note p{margin:0 0 12px;max-width:40em}
-@media(max-width:640px){.note{grid-template-columns:1fr}.note .stampbox{max-width:150px}}
-.rows>div{display:grid;grid-template-columns:minmax(150px,.7fr) 2fr;gap:6px 28px;padding:20px 0;border-top:2px solid var(--line)}
-.rows>div:last-child{border-bottom:2px solid var(--line)}
-.rows b{font:400 1.25rem "Yatra One",serif;color:var(--ink)}.rows span{color:var(--mut)}
-@media(max-width:640px){.rows>div{grid-template-columns:1fr}}
-.dates{display:flex;flex-wrap:wrap;gap:0;border:2px solid var(--ink)}
-.dates div{flex:1 1 180px;padding:18px 20px;border-right:2px solid var(--ink)}
-.dates div:last-child{border-right:0}
-.dates b{display:block;font:400 2.1rem/1 "Yatra One",serif;color:var(--brick)}
-.dates small{display:block;font-size:.95rem;color:var(--mut);margin-top:6px}
-@media(max-width:640px){.dates div{border-right:0;border-bottom:2px solid var(--ink)}.dates div:last-child{border-bottom:0}}
-.view{display:none}.view.show{display:block}
-.ph{padding:44px 0 26px;border-bottom:2px solid var(--ink);background:var(--soft)}.ph h1{font-size:clamp(1.9rem,5vw,2.8rem);margin:0}.ph p{margin:6px 0 0;color:var(--mut)}
-ul.g{padding-left:1.2em;max-width:40em}ul.g li{margin-bottom:6px}
-form{display:grid;gap:26px;max-width:720px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:26px}@media(max-width:640px){.two{grid-template-columns:1fr}}
-label{display:block;font-weight:600;font-size:.98rem}label small{font-weight:400;color:var(--mut)}
-input,select,textarea{width:100%;font:inherit;color:var(--txt);background:transparent;border:0;border-bottom:2px solid var(--ink);padding:8px 2px;border-radius:0}
-textarea{border:2px solid var(--ink);padding:10px}
-input:focus,select:focus,textarea:focus{background:#f3b41b22;outline:none;border-color:var(--brick)}
-select{background:var(--paper)}
-.ck{display:flex;gap:12px;font-weight:400}.ck input{width:22px;height:22px;flex:none;accent-color:var(--brick)}
-.err{color:#c4262e;font-size:.93rem;min-height:1.2em}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .err{color:#ff8d92}}
-.item{border:2px solid var(--ink);padding:18px 20px;margin-bottom:16px;background:var(--paper);position:relative}
-.item h3{font-size:1.2rem;margin:0 0 2px;padding-right:130px}.item .m{color:var(--mut);font-size:.95rem}
-.st{position:absolute;top:16px;right:16px;font:400 .95rem "Yatra One",serif;color:var(--ink);border:2px solid var(--ink);padding:2px 10px;transform:rotate(3deg)}
-.st.Accepted{color:#1d7a4a;border-color:#1d7a4a}.st.Rejected{color:var(--brick);border-color:var(--brick)}.st.Withdrawn{opacity:.5}
-@media(max-width:520px){.st{position:static;display:inline-block;margin-bottom:8px}.item h3{padding:0}}
-.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.acts .btn{padding:6px 14px;min-height:36px;font-size:.92rem;box-shadow:none}
-.ok{background:var(--haldi);color:#16215b;border:2px solid #16215b;padding:14px 18px;margin-bottom:20px;font-weight:600}
-.empty{border:2px dashed var(--ink);padding:36px 22px;text-align:center}
-.tot{display:flex;flex-wrap:wrap;gap:26px;margin-bottom:22px}.tot div{font-size:.95rem;color:var(--mut)}.tot b{display:block;font:400 2.2rem/1 "Yatra One",serif;color:var(--brick)}
-footer{background:var(--ink);color:var(--paper);padding:26px 0;font-size:.95rem}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) footer{color:#16215b}}
-footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
-@media(prefers-reduced-motion:no-preference){.gate svg{animation:in .9s ease-out both}@keyframes in{from{opacity:0;transform:translateY(14px)}}}
-</style></head><body>
-<header><div class="w bar"><a class="logo" href="#home">ICAST 2027</a>
-<button id="bg" aria-expanded="false" aria-controls="nv">Menu</button>
-<nav id="nv" aria-label="Main"><a href="#home" data-v="home">Home</a><a href="#call" data-v="call">Call for papers</a><a href="#mine" data-v="mine">My papers</a><a href="#chair" data-v="chair">Chairs</a><a class="go" href="#submit">Send a paper</a></nav></div><div class="ikat"></div></header>
-<main>
-<div class="view" id="v-home">
-<div class="hero"><div class="big" aria-hidden="true">తెలంగాణ</div>
-<div class="w"><div>
-<p class="left" id="left"></p>
-<h1>Research on AI and sustainable technology, in the city of Charminar</h1>
-<p>Three days in Hyderabad, 18 to 20 June 2027. Engineers, farmers’ scientists and city planners will share what actually works. Bring your paper.</p>
-<a class="btn" href="#submit">Send a paper</a> <a class="btn alt" href="#call">Read the call</a></div>
-<div class="gate"><svg viewBox="0 0 240 280" role="img" aria-label="Kakatiya gateway arch">
-<g fill="#16215b"><rect x="14" y="120" width="34" height="150"/><rect x="192" y="120" width="34" height="150"/><rect x="4" y="262" width="54" height="12"/><rect x="182" y="262" width="54" height="12"/><rect x="8" y="108" width="46" height="14"/><rect x="186" y="108" width="46" height="14"/></g>
-<path d="M30 112Q30 20 120 20Q210 20 210 112" fill="none" stroke="#16215b" stroke-width="26"/>
-<path d="M30 112Q30 38 120 38Q210 38 210 112" fill="none" stroke="#a8381f" stroke-width="6" stroke-dasharray="3 9" stroke-linecap="round"/>
-<g fill="#a8381f"><rect x="22" y="150" width="18" height="10"/><rect x="22" y="180" width="18" height="10"/><rect x="22" y="210" width="18" height="10"/><rect x="200" y="150" width="18" height="10"/><rect x="200" y="180" width="18" height="10"/><rect x="200" y="210" width="18" height="10"/></g>
-<circle cx="120" cy="140" r="26" fill="none" stroke="#16215b" stroke-width="5"/><circle cx="120" cy="140" r="9" fill="#a8381f"/></svg></div>
-</div></div>
-<div class="ikat"></div>
-<section class="sec"><div class="w note"><div class="stampbox">From the<br>organising<br>chairs</div>
-<div><h2>We read every paper</h2>
-<p>Last year we saw good work get lost in long queues. This time every submission gets three reviewers, and every author gets written feedback, accepted or not.</p>
-<p>First-time authors and students from smaller colleges are very welcome. If your English needs polish, tell us in the form and we will pair you with a volunteer.</p>
-<p>Questions? Write to icast2027@example.org and a real person will answer.</p></div></div></section>
-<section class="sec soft"><div class="w"><h2>Four tracks</h2><div class="rows">
-<div><b>Artificial intelligence</b><span>Language models, vision, and honest discussions of where they fail.</span></div>
-<div><b>Smart agriculture</b><span>Crop prediction, soil sensing, and water use for dry-land farms.</span></div>
-<div><b>Green energy</b><span>Solar, storage, smart grids and electric buses.</span></div>
-<div><b>Smart cities</b><span>Traffic, air quality, flood warning and public health data.</span></div></div></div></section>
-<section class="sec"><div class="w"><h2>Mark your calendar</h2><div class="dates">
-<div><b>15 Mar</b><small>Papers due</small></div><div><b>20 Apr</b><small>Decisions sent</small></div><div><b>10 May</b><small>Final version due</small></div><div><b>18 Jun</b><small>Conference begins</small></div></div></div></section>
-</div>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ICAST 2027 · Conference, Speakers, Chairs &amp; Papers · Hyderabad</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Hind:wght@400;500;600&family=Noto+Serif+Telugu:wght@700;900&display=swap">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-<div class="view" id="v-call"><div class="ph"><div class="w"><h1>Call for papers</h1><p>Original work that has not been published anywhere else.</p></div></div>
-<section class="sec"><div class="w"><h2>How to prepare your paper</h2><ul class="g"><li>6 to 8 pages, PDF, in the conference template.</li><li>Take your names and college out of the PDF. Reviewers should not know who you are.</li><li>Cite your own earlier work in the third person.</li><li>One author must register and present if the paper is accepted.</li></ul>
-<h2 style="margin-top:36px">Dates</h2><div class="dates"><div><b>15 Mar</b><small>Papers due, 11:59 pm IST</small></div><div><b>20 Apr</b><small>Decisions sent</small></div><div><b>10 May</b><small>Final version due</small></div><div><b>18 to 20 Jun</b><small>Conference, Hyderabad</small></div></div>
-<p style="margin-top:28px"><a class="btn" href="#submit">Send a paper</a></p></div></section></div>
+  <header>
+    <div class="w bar">
+      <a class="logo" href="#home">
+        <span class="logo-dot" aria-hidden="true"></span>
+        <span>ICAST 2027</span>
+      </a>
 
-<div class="view" id="v-submit"><div class="ph"><div class="w"><h1>Send a paper</h1><p>Takes about five minutes. You can withdraw until the deadline.</p></div></div>
-<section class="sec"><div class="w"><form id="f" novalidate>
-<div><label for="t">Title of the paper</label><input id="t"><div class="err" data-e="t"></div></div>
-<div class="two"><div><label for="tr">Track</label><select id="tr"><option>Artificial intelligence</option><option>Smart agriculture</option><option>Green energy</option><option>Smart cities</option></select></div>
-<div><label for="em">Your email</label><input id="em" type="email" placeholder="name@college.edu"><div class="err" data-e="em"></div></div></div>
-<div><label for="au">Authors and colleges <small>(one per line)</small></label><textarea id="au" rows="3" placeholder="Ravi Kumar, Osmania University"></textarea><div class="err" data-e="au"></div></div>
-<div><label for="ab">Abstract <small>(about 150 to 250 words)</small></label><textarea id="ab" rows="7"></textarea><div class="err" data-e="ab"></div></div>
-<div class="two"><div><label for="kw">Keywords <small>(separate with commas)</small></label><input id="kw"></div>
-<div><label for="fl">Paper as PDF</label><input id="fl" type="file" accept="application/pdf"><div class="err" data-e="fl"></div></div></div>
-<div><label class="ck"><input type="checkbox" id="ag"><span>This work is my own, it is not under review elsewhere, and the PDF has no author names.</span></label><div class="err" data-e="ag"></div></div>
-<div><button class="btn" type="submit">Send paper</button></div></form></div></section></div>
+      <nav id="nv" aria-label="Main">
+        <a href="#home" data-v="home">Home</a>
+        <a href="#directory" data-v="directory">Directory</a>
+        <a href="#conference" data-v="conference">Conference</a>
+        <a href="#speakers" data-v="speakers">Speakers</a>
+        <a href="#chair" data-v="chair">Chairs</a>
+        <a href="#call" data-v="call">Call</a>
+        <a href="#mine" data-v="mine">My papers</a>
+        <a class="go" href="#submit" data-v="submit">Send a paper</a>
+      </nav>
 
-<div class="view" id="v-mine"><div class="ph"><div class="w"><h1>My papers</h1><p>See where each paper stands.</p></div></div>
-<section class="sec"><div class="w"><div id="flash"></div><div id="mine"></div></div></section></div>
+      <div class="nav-actions">
+        <button class="theme-btn" id="theme-toggle" type="button" title="Toggle light/dark theme">Theme</button>
+        <button id="bg" type="button" aria-expanded="false" aria-controls="nv">Menu</button>
+      </div>
+    </div>
+    <div class="ikat" aria-hidden="true"></div>
+  </header>
 
-<div class="view" id="v-chair"><div class="ph"><div class="w"><h1>For the chairs</h1><p>Demo desk: set the status of each paper and export the list.</p></div></div>
-<section class="sec"><div class="w"><div class="tot" id="tot"></div><p><button class="btn alt" id="csv" style="color:var(--ink)">Download CSV</button></p><div id="adm"></div></div></section></div>
-</main>
-<footer><div class="ikat" style="margin-top:-26px;margin-bottom:22px"></div><div class="w"><span>ICAST 2027 · Hyderabad, Telangana</span><span>Demo site. Your data stays in this browser.</span></div></footer>
-<script>
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-let S=[];try{S=JSON.parse(localStorage.getItem("icast2")||"[]")}catch(e){}
-const save=()=>{try{localStorage.setItem("icast2",JSON.stringify(S))}catch(e){}};
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const V=["home","call","submit","mine","chair"];
-function route(){const h=(location.hash||"#home").slice(1),v=V.includes(h)?h:"home";
-$$(".view").forEach(x=>x.classList.toggle("show",x.id==="v-"+v));
-$$("nav a[data-v]").forEach(a=>a.classList.toggle("on",a.dataset.v===v));
-$("#nv").classList.remove("open");$("#bg").setAttribute("aria-expanded","false");
-if(v==="mine")dm();if(v==="chair")dc();scrollTo(0,0)}
-addEventListener("hashchange",route);route();
-$("#bg").onclick=()=>{$("#bg").setAttribute("aria-expanded",$("#nv").classList.toggle("open"))};
-const d=Math.ceil((new Date("2027-03-15T23:59:00+05:30")-Date.now())/864e5);
-$("#left").textContent=d>0?d+" days left to send your paper, deadline 15 March 2027":"Submissions are closed";
-$("#f").addEventListener("submit",e=>{e.preventDefault();$$(".err").forEach(x=>x.textContent="");
-const v=i=>$("#"+i).value.trim();let bad=0;const er=(k,m)=>{$(`[data-e=${k}]`).textContent=m;bad=1};
-if(v("t").length<5)er("t","Type the full title of your paper.");
-if(!/^\S+@\S+\.\S+$/.test(v("em")))er("em","Use an email like name@college.edu.");
-if(!v("au"))er("au","Add at least one author and college.");
-if(v("ab").split(/\s+/).filter(Boolean).length<30)er("ab","Your abstract needs at least 30 words.");
-const f=$("#fl").files[0];if(!f)er("fl","Attach your paper as a PDF.");else if(f.type!=="application/pdf")er("fl","Only PDF files can be sent.");
-if(!$("#ag").checked)er("ag","Tick the box to confirm the statement.");
-if(bad){$(".err:not(:empty)").scrollIntoView({block:"center"});return}
-S.unshift({id:"P"+(101+S.length),title:v("t"),track:v("tr"),email:v("em"),authors:v("au"),file:f.name,status:"Received",date:new Date().toLocaleDateString("en-IN")});
-save();$("#f").reset();location.hash="#mine";$("#flash").innerHTML='<div class="ok" role="status">Paper received. We will email you when reviewing starts.</div>'});
-function dm(){const el=$("#mine");if(!S.length){el.innerHTML='<div class="empty"><p>No papers yet. Your first one is waiting to be written.</p><a class="btn" href="#submit">Send a paper</a></div>';return}
-el.innerHTML=S.map((p,i)=>`<div class="item"><span class="st ${p.status}">${esc(p.status)}</span><h3>${esc(p.id)} · ${esc(p.title)}</h3><div class="m">${esc(p.track)} · ${esc(p.file)} · sent ${esc(p.date)}</div>${p.status==="Received"?`<div class="acts"><button class="btn alt" data-w="${i}">Withdraw paper</button></div>`:""}</div>`).join("");
-$$("[data-w]").forEach(b=>b.onclick=()=>{S[b.dataset.w].status="Withdrawn";save();dm()})}
-function dc(){const c=s=>S.filter(p=>p.status===s).length;
-$("#tot").innerHTML=[["Papers",S.length],["Received",c("Received")],["In review",c("In review")],["Accepted",c("Accepted")],["Rejected",c("Rejected")]].map(a=>`<div><b>${a[1]}</b>${a[0]}</div>`).join("");
-$("#adm").innerHTML=S.length?S.map((p,i)=>`<div class="item"><span class="st ${p.status}">${esc(p.status)}</span><h3>${esc(p.id)} · ${esc(p.title)}</h3><div class="m">${esc(p.authors.split("\n")[0])} · ${esc(p.track)}</div><div class="acts">${["In review","Accepted","Rejected"].map(s=>`<button class="btn alt" data-s="${i}|${s}">${s}</button>`).join("")}</div></div>`).join(""):'<div class="empty">Nothing to review yet. Papers show up here once authors send them.</div>';
-$$("[data-s]").forEach(b=>b.onclick=()=>{const[i,s]=b.dataset.s.split("|");S[i].status=s;save();dc()})}
-$("#csv").onclick=()=>{const q=s=>'"'+String(s).replace(/"/g,'""')+'"';
-const r=[["ID","Title","Track","Email","Status"],...S.map(p=>[p.id,p.title,p.track,p.email,p.status])].map(x=>x.map(q).join(",")).join("\n");
-const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([r],{type:"text/csv"}));a.download="papers.csv";a.click()};
-</script></body></html>
+  <main>
+    <!-- HOME VIEW -->
+    <div class="view" id="v-home">
+      <section class="hero">
+        <div class="big" aria-hidden="true">తెలంగాణ</div>
+        <div class="w">
+          <div>
+            <div class="hero-badge" id="hero-badge">18–20 June 2027 · Hyderabad, Telangana</div>
+            <h1 id="hero-title">Research on AI and sustainable technology, in the city of Charminar</h1>
+            <p class="hero-sub" id="hero-about">Three days in Hyderabad bringing together engineers, farmers’ scientists and city planners to share field-tested work. Bring your paper or join the sessions.</p>
+
+            <div class="countdown" id="countdown" aria-label="Countdown to paper deadline">
+              <div class="cd-box"><b id="cd-d">--</b><span>Days</span></div>
+              <div class="cd-box"><b id="cd-h">--</b><span>Hours</span></div>
+              <div class="cd-box"><b id="cd-m">--</b><span>Mins</span></div>
+              <div class="cd-box"><b id="cd-s">--</b><span>Secs</span></div>
+            </div>
+
+            <div class="hero-actions">
+              <a class="btn" href="#submit">Send a paper</a>
+              <a class="btn alt" href="#speakers">Meet speakers</a>
+              <a class="btn alt" href="#conference">Conference program</a>
+            </div>
+          </div>
+
+          <div class="gate" id="hero-gate">
+            <svg viewBox="0 0 240 280" role="img" aria-label="Animated Kakatiya gateway arch">
+              <g fill="#16215b">
+                <rect x="14" y="120" width="34" height="150"/>
+                <rect x="192" y="120" width="34" height="150"/>
+                <rect x="4" y="262" width="54" height="12"/>
+                <rect x="182" y="262" width="54" height="12"/>
+                <rect x="8" y="108" width="46" height="14"/>
+                <rect x="186" y="108" width="46" height="14"/>
+              </g>
+              <path class="gate-arch" d="M30 112Q30 20 120 20Q210 20 210 112" fill="none" stroke="#16215b" stroke-width="26"/>
+              <path class="gate-inner-arch" d="M30 112Q30 38 120 38Q210 38 210 112" fill="none" stroke="#a8381f" stroke-width="6" stroke-dasharray="3 9" stroke-linecap="round"/>
+              <g fill="#a8381f">
+                <rect x="22" y="150" width="18" height="10"/>
+                <rect x="22" y="180" width="18" height="10"/>
+                <rect x="22" y="210" width="18" height="10"/>
+                <rect x="200" y="150" width="18" height="10"/>
+                <rect x="200" y="180" width="18" height="10"/>
+                <rect x="200" y="210" width="18" height="10"/>
+              </g>
+              <g class="gate-ring">
+                <circle cx="120" cy="140" r="28" fill="none" stroke="#16215b" stroke-width="5" stroke-dasharray="10 6"/>
+              </g>
+              <circle class="gate-core" cx="120" cy="140" r="9" fill="#a8381f"/>
+            </svg>
+          </div>
+        </div>
+      </section>
+      <div class="ikat" aria-hidden="true"></div>
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track" id="marquee-track">
+          <span class="marquee-item"><span class="marquee-dot"></span>ICAST 2027 · Hyderabad, Telangana</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Artificial Intelligence</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Smart Agriculture</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Green Energy &amp; Grids</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Smart Cities &amp; Climate</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Double-Blind Three-Reviewer Feedback</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>ICAST 2027 · Hyderabad, Telangana</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Artificial Intelligence</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Smart Agriculture</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Green Energy &amp; Grids</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Smart Cities &amp; Climate</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Double-Blind Three-Reviewer Feedback</span>
+        </div>
+      </div>
+
+      <div class="w">
+        <form class="finder-bar" id="home-finder">
+          <div>
+            <label for="hf-q">Search conferences</label>
+            <input id="hf-q" placeholder="Keyword, speaker, or city...">
+          </div>
+          <div>
+            <label for="hf-topic">Topic</label>
+            <select id="hf-topic">
+              <option value="All">All topics</option>
+              <option>Artificial intelligence</option>
+              <option>Smart agriculture</option>
+              <option>Green energy</option>
+              <option>Smart cities</option>
+            </select>
+          </div>
+          <div>
+            <label for="hf-city">City</label>
+            <select id="hf-city">
+              <option value="All">All cities</option>
+            </select>
+          </div>
+          <div>
+            <label for="hf-month">Month</label>
+            <select id="hf-month">
+              <option value="All">All months</option>
+            </select>
+          </div>
+          <button class="btn" type="submit">Browse directory</button>
+        </form>
+      </div>
+
+      <section class="sec reveal">
+        <div class="w note">
+          <div class="stampbox">From the<br>organising<br>chairs</div>
+          <div>
+            <h2>We read every paper</h2>
+            <p>Last year we saw good work get lost in long queues. This time every submission gets three reviewers, and every author gets written feedback, accepted or not.</p>
+            <p>First-time authors and students from smaller colleges are very welcome. If your English needs polish, tell us in the form and we will pair you with a volunteer.</p>
+            <p>Questions? Write to <strong id="home-email">icast2027@example.org</strong> and a real person will answer.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec soft reveal">
+        <div class="w">
+          <div class="sec-head">
+            <div>
+              <h2>Live conference pulse</h2>
+              <p>Real-time counts served directly from our Hyderabad conference database.</p>
+            </div>
+            <a class="btn alt sm" href="#conference">Open conference hub</a>
+          </div>
+          <div class="stats-strip" id="home-stats"></div>
+        </div>
+      </section>
+
+      <section class="sec reveal">
+        <div class="w">
+          <div class="sec-head">
+            <div>
+              <h2>Featured speakers</h2>
+              <p>Keynote researchers, technologists, and field practitioners.</p>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <button class="btn sm" type="button" data-open-modal="speaker">+ Add speaker</button>
+              <a class="btn alt sm" href="#speakers">All speakers</a>
+            </div>
+          </div>
+          <div class="card-grid" id="home-speakers"></div>
+        </div>
+      </section>
+
+      <section class="sec soft reveal">
+        <div class="w">
+          <h2>Four tracks</h2>
+          <div class="rows">
+            <div><b>Artificial intelligence</b><span>Language models, vision, and honest discussions of where they fail.</span></div>
+            <div><b>Smart agriculture</b><span>Crop prediction, soil sensing, and water use for dry-land farms.</span></div>
+            <div><b>Green energy</b><span>Solar, storage, smart grids and electric buses.</span></div>
+            <div><b>Smart cities</b><span>Traffic, air quality, flood warning and public health data.</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec reveal">
+        <div class="w">
+          <div class="sec-head">
+            <div>
+              <h2>Organising chairs</h2>
+              <p>Program and track chairs guiding peer review and local logistics.</p>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <button class="btn sm" type="button" data-open-modal="chair">+ Add chair</button>
+              <a class="btn alt sm" href="#chair">Chairs &amp; review desk</a>
+            </div>
+          </div>
+          <div class="card-grid" id="home-chairs"></div>
+        </div>
+      </section>
+
+      <section class="sec soft reveal">
+        <div class="w">
+          <h2>Mark your calendar</h2>
+          <div class="dates" id="home-dates">
+            <div><b>15 Mar</b><small>Papers due</small></div>
+            <div><b>20 Apr</b><small>Decisions sent</small></div>
+            <div><b>10 May</b><small>Final version due</small></div>
+            <div><b>18 Jun</b><small>Conference begins</small></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec reveal">
+        <div class="w">
+          <div class="alert-panel">
+            <div class="alert-orb" aria-hidden="true"></div>
+            <div>
+              <span class="badge" style="background:#16215b;color:#fffefb">Live Conference Alerts</span>
+              <h2 style="margin:10px 0 6px">Never miss a Call for Papers</h2>
+              <p style="margin:0">Pick your research track and preferred city. We store your preference directly in our conference alert registry.</p>
+            </div>
+            <form id="home-alert-form" style="display:grid;gap:12px">
+              <div class="two" style="gap:12px">
+                <div>
+                  <label for="ha-email">Your email</label>
+                  <input id="ha-email" type="email" required placeholder="researcher@institute.edu">
+                </div>
+                <div>
+                  <label for="ha-topic">Topic</label>
+                  <select id="ha-topic">
+                    <option value="All Topics">All Topics</option>
+                    <option>Artificial intelligence</option>
+                    <option>Smart agriculture</option>
+                    <option>Green energy</option>
+                    <option>Smart cities</option>
+                  </select>
+                </div>
+              </div>
+              <div class="two" style="gap:12px">
+                <div>
+                  <label for="ha-city">City / Region</label>
+                  <input id="ha-city" placeholder="Hyderabad, Bengaluru, or All Cities">
+                </div>
+                <div style="display:flex;align-items:flex-end">
+                  <button class="btn" type="submit" style="width:100%">Subscribe to alerts</button>
+                </div>
+              </div>
+              <div id="home-alert-flash"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- DIRECTORY VIEW -->
+    <div class="view" id="v-directory">
+      <div class="ph">
+        <div class="w ph-row">
+          <div>
+            <h1>Conference Directory</h1>
+            <p>Browse partner conferences and symposia by topic, city, region, or month.</p>
+          </div>
+          <button class="btn" type="button" data-open-modal="event">+ Add conference event</button>
+        </div>
+      </div>
+
+      <section class="sec">
+        <div class="w">
+          <div class="toolbar">
+            <div class="pills" id="dir-axis-tabs">
+              <button class="pill active" type="button" data-axis="all">All conferences</button>
+              <button class="pill" type="button" data-axis="topic">Browse by topic</button>
+              <button class="pill" type="button" data-axis="city">Browse by city</button>
+              <button class="pill" type="button" data-axis="month">Browse by month</button>
+            </div>
+            <div class="search-box">
+              <input id="dir-search" type="search" placeholder="Filter by title, city, organizer...">
+            </div>
+          </div>
+
+          <div id="dir-active-filters" style="margin-bottom:16px"></div>
+          <div class="tax-grid" id="dir-taxonomy" style="display:none"></div>
+          <div class="card-grid" id="dir-events"></div>
+        </div>
+      </section>
+
+      <section class="sec soft">
+        <div class="w">
+          <div class="alert-panel">
+            <div class="alert-orb" aria-hidden="true"></div>
+            <div>
+              <span class="badge" style="background:#16215b;color:#fffefb">Custom Notifications</span>
+              <h2 style="margin:10px 0 6px">Subscribe to Track &amp; City Alerts</h2>
+              <p style="margin:0">Get notified when new conferences or submission deadlines are added to the directory.</p>
+            </div>
+            <form id="dir-alert-form" style="display:grid;gap:12px">
+              <div class="two" style="gap:12px">
+                <div>
+                  <label for="da-email">Email</label>
+                  <input id="da-email" type="email" required placeholder="name@university.edu">
+                </div>
+                <div>
+                  <label for="da-freq">Frequency</label>
+                  <select id="da-freq">
+                    <option>Weekly</option>
+                    <option>Instant</option>
+                    <option>Monthly Digest</option>
+                  </select>
+                </div>
+              </div>
+              <div class="two" style="gap:12px">
+                <div>
+                  <label for="da-topic">Topic</label>
+                  <select id="da-topic">
+                    <option value="All Topics">All Topics</option>
+                    <option>Artificial intelligence</option>
+                    <option>Smart agriculture</option>
+                    <option>Green energy</option>
+                    <option>Smart cities</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="da-city">Preferred City</label>
+                  <input id="da-city" value="Hyderabad">
+                </div>
+              </div>
+              <div>
+                <button class="btn" type="submit">Activate conference alert</button>
+              </div>
+              <div id="dir-alert-flash"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- CONFERENCE & PROGRAM VIEW -->
+    <div class="view" id="v-conference">
+      <div class="ph">
+        <div class="w ph-row">
+          <div>
+            <h1>Conference &amp; Program</h1>
+            <p>Venue details, 3-day schedule, speakers, session chairs, and attendee registration.</p>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <button class="btn alt sm" type="button" data-open-modal="conference">Edit conference</button>
+            <button class="btn sm" type="button" data-open-modal="session">+ Add session</button>
+          </div>
+        </div>
+      </div>
+
+      <section class="sec">
+        <div class="w">
+          <div class="conf-banner" id="conf-banner"></div>
+
+          <div class="sec-head">
+            <div>
+              <h2>3-Day Conference Schedule</h2>
+              <p>Filter sessions by day or track. Each session links to its speaker and presiding chair.</p>
+            </div>
+          </div>
+
+          <div class="toolbar">
+            <div class="pills" id="sched-days">
+              <button class="pill active" type="button" data-day="All">All days</button>
+              <button class="pill" type="button" data-day="Day 1 · 18 Jun">Day 1 · 18 Jun</button>
+              <button class="pill" type="button" data-day="Day 2 · 19 Jun">Day 2 · 19 Jun</button>
+              <button class="pill" type="button" data-day="Day 3 · 20 Jun">Day 3 · 20 Jun</button>
+            </div>
+            <div class="pills" id="sched-tracks">
+              <button class="pill active" type="button" data-track="All">All tracks</button>
+              <button class="pill" type="button" data-track="Artificial intelligence">AI</button>
+              <button class="pill" type="button" data-track="Smart agriculture">Agriculture</button>
+              <button class="pill" type="button" data-track="Green energy">Green energy</button>
+              <button class="pill" type="button" data-track="Smart cities">Smart cities</button>
+            </div>
+          </div>
+
+          <div class="timeline" id="schedule-list"></div>
+        </div>
+      </section>
+
+      <section class="sec soft">
+        <div class="w">
+          <h2>Register as an attendee</h2>
+          <p style="color:var(--mut);margin-top:0">Reserve your seat in Hyderabad. Instant conference badge ID generated on submission.</p>
+          <div id="reg-flash"></div>
+          <form class="styled-form" id="reg-form" novalidate>
+            <div class="two">
+              <div>
+                <label for="reg-name">Full name</label>
+                <input id="reg-name" required placeholder="Dr. Priya Reddy">
+                <div class="err" data-re="name"></div>
+              </div>
+              <div>
+                <label for="reg-email">Email</label>
+                <input id="reg-email" type="email" required placeholder="priya@university.edu">
+                <div class="err" data-re="email"></div>
+              </div>
+            </div>
+            <div class="two">
+              <div>
+                <label for="reg-aff">Institution / Organization</label>
+                <input id="reg-aff" required placeholder="Osmania University">
+                <div class="err" data-re="aff"></div>
+              </div>
+              <div>
+                <label for="reg-ticket">Pass type</label>
+                <select id="reg-ticket">
+                  <option>Student</option>
+                  <option>Academic</option>
+                  <option>Industry</option>
+                  <option>Presenter</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label for="reg-track">Primary track interest</label>
+              <select id="reg-track">
+                <option>Artificial intelligence</option>
+                <option>Smart agriculture</option>
+                <option>Green energy</option>
+                <option>Smart cities</option>
+              </select>
+            </div>
+            <div>
+              <button class="btn" type="submit">Complete registration</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+
+    <!-- SPEAKERS VIEW -->
+    <div class="view" id="v-speakers">
+      <div class="ph">
+        <div class="w ph-row">
+          <div>
+            <h1>Speakers &amp; Participants</h1>
+            <p>The 2027 program convenes researchers, technologists, agricultural scientists, and civic planners across our four tracks. Browse the full line-up below.</p>
+          </div>
+          <button class="btn" type="button" data-open-modal="speaker">+ Add a speaker</button>
+        </div>
+      </div>
+
+      <section class="sec">
+        <div class="w">
+          <!-- Featured Speakers Carousel -->
+          <div class="spk-feat" id="spk-feat-section">
+            <div class="spk-feat__head">
+              <h2 class="spk-section-title">Featured Speakers</h2>
+              <div class="spk-feat__nav">
+                <span class="spk-feat__count" id="featured-spk-count"></span>
+                <button class="spk-carousel__btn" id="feat-prev" type="button" aria-label="Previous featured speakers">&lsaquo;</button>
+                <button class="spk-carousel__btn" id="feat-next" type="button" aria-label="Next featured speakers">&rsaquo;</button>
+              </div>
+            </div>
+            <div class="spk-feat__track" id="featured-spk-track" tabindex="0" role="region" aria-label="Featured speakers carousel"></div>
+          </div>
+
+          <!-- Browse All Speakers -->
+          <h2 class="spk-section-title">Browse all speakers</h2>
+
+          <div class="spk-search-box" role="search">
+            <label for="spk-search">Search by name, organisation, or talk</label>
+            <input id="spk-search" type="search" placeholder="e.g. Deshmukh, IIIT Hyderabad, Solar">
+          </div>
+
+          <div class="spk-filters">
+            <div class="spk-filter-row" role="group" aria-label="Filter by track">
+              <span class="spk-filter-label">Track</span>
+              <div class="pills" id="spk-tracks">
+                <button class="pill active" type="button" data-track="All"><span class="chip-dot" style="background:var(--ink)"></span>All</button>
+                <button class="pill" type="button" data-track="Artificial intelligence"><span class="chip-dot" style="background:#a8381f"></span>Artificial intelligence</button>
+                <button class="pill" type="button" data-track="Smart agriculture"><span class="chip-dot" style="background:#1d7a4a"></span>Smart agriculture</button>
+                <button class="pill" type="button" data-track="Green energy"><span class="chip-dot" style="background:#16215b"></span>Green energy</button>
+                <button class="pill" type="button" data-track="Smart cities"><span class="chip-dot" style="background:#b87400"></span>Smart cities</button>
+              </div>
+            </div>
+
+            <div class="spk-filter-row" role="group" aria-label="Filter by role">
+              <span class="spk-filter-label">Role</span>
+              <div class="pills" id="spk-roles">
+                <button class="pill active" type="button" data-role="All">All</button>
+                <button class="pill" type="button" data-role="Keynote">Keynote</button>
+                <button class="pill" type="button" data-role="Invited">Invited</button>
+                <button class="pill" type="button" data-role="Workshop Lead">Workshop Lead</button>
+                <button class="pill" type="button" data-role="Panelist">Panelist</button>
+              </div>
+            </div>
+
+            <div class="spk-filter-row" role="group" aria-label="Filter by day">
+              <span class="spk-filter-label">Day</span>
+              <div class="pills" id="spk-days">
+                <button class="pill active" type="button" data-spk-day="All">All days</button>
+                <button class="pill" type="button" data-spk-day="Day 1 · 18 Jun">Day 1 · 18 Jun</button>
+                <button class="pill" type="button" data-spk-day="Day 2 · 19 Jun">Day 2 · 19 Jun</button>
+                <button class="pill" type="button" data-spk-day="Day 3 · 20 Jun">Day 3 · 20 Jun</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="spk-resultbar">
+            <div class="spk-count" id="spk-count"></div>
+            <div class="spk-controls">
+              <select class="spk-sort" id="spk-sort" aria-label="Sort speakers">
+                <option value="featured">Featured first</option>
+                <option value="az">Name A &rarr; Z</option>
+                <option value="za">Name Z &rarr; A</option>
+              </select>
+              <button class="spk-clear" id="spk-clear" type="button" style="display:none">Clear filters</button>
+            </div>
+          </div>
+
+          <div class="speakers-roster-grid" id="speakers-grid"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- CALL FOR PAPERS VIEW -->
+    <div class="view" id="v-call">
+      <div class="ph">
+        <div class="w">
+          <h1>Call for papers</h1>
+          <p>Original work that has not been published anywhere else.</p>
+        </div>
+      </div>
+      <section class="sec">
+        <div class="w">
+          <h2>How to prepare your paper</h2>
+          <ul class="g">
+            <li>6 to 8 pages, PDF, in the conference template.</li>
+            <li>Take your names and college out of the PDF. Reviewers should not know who you are.</li>
+            <li>Cite your own earlier work in the third person.</li>
+            <li>One author must register and present if the paper is accepted.</li>
+          </ul>
+          <h2 style="margin-top:36px">Dates</h2>
+          <div class="dates" id="call-dates">
+            <div><b>15 Mar</b><small>Papers due, 11:59 pm IST</small></div>
+            <div><b>20 Apr</b><small>Decisions sent</small></div>
+            <div><b>10 May</b><small>Final version due</small></div>
+            <div><b>18 to 20 Jun</b><small>Conference, Hyderabad</small></div>
+          </div>
+          <p style="margin-top:28px"><a class="btn" href="#submit">Send a paper</a></p>
+        </div>
+      </section>
+    </div>
+
+    <!-- SUBMIT PAPER VIEW -->
+    <div class="view" id="v-submit">
+      <div class="ph">
+        <div class="w">
+          <h1>Send a paper</h1>
+          <p>Uploaded directly to the conference backend. Takes about five minutes.</p>
+        </div>
+      </div>
+      <section class="sec">
+        <div class="w">
+          <form class="styled-form" id="f" novalidate>
+            <div>
+              <label for="t">Title of the paper</label>
+              <input id="t" name="title" placeholder="e.g. Solar-Assisted Soil Sensing for Dryland Cotton">
+              <div class="err" data-e="t"></div>
+            </div>
+            <div class="two">
+              <div>
+                <label for="tr">Track</label>
+                <select id="tr" name="track">
+                  <option>Artificial intelligence</option>
+                  <option>Smart agriculture</option>
+                  <option>Green energy</option>
+                  <option>Smart cities</option>
+                </select>
+              </div>
+              <div>
+                <label for="em">Your email</label>
+                <input id="em" name="email" type="email" placeholder="name@college.edu">
+                <div class="err" data-e="em"></div>
+              </div>
+            </div>
+            <div>
+              <label for="au">Authors and colleges <small>(one per line)</small></label>
+              <textarea id="au" name="authors" rows="3" placeholder="Ravi Kumar, Osmania University"></textarea>
+              <div class="err" data-e="au"></div>
+            </div>
+            <div>
+              <label for="ab">Abstract <small>(at least 30 words)</small></label>
+              <textarea id="ab" name="abstract" rows="6"></textarea>
+              <div class="err" data-e="ab"></div>
+            </div>
+            <div class="two">
+              <div>
+                <label for="kw">Keywords <small>(separate with commas)</small></label>
+                <input id="kw" name="keywords" placeholder="sensors, hydrology, Telangana">
+              </div>
+              <div>
+                <label for="fl">Paper as PDF <small>(max 10 MB)</small></label>
+                <input id="fl" name="file" type="file" accept="application/pdf">
+                <div class="err" data-e="fl"></div>
+              </div>
+            </div>
+            <div>
+              <label class="ck">
+                <input type="checkbox" id="polish">
+                <span>Request volunteer English-polish mentorship for this submission.</span>
+              </label>
+            </div>
+            <div>
+              <label class="ck">
+                <input type="checkbox" id="ag">
+                <span>This work is my own, it is not under review elsewhere, and the PDF has no author names.</span>
+              </label>
+              <div class="err" data-e="ag"></div>
+            </div>
+            <div>
+              <button class="btn" id="submit-btn" type="submit">Send paper</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+
+    <!-- MY PAPERS VIEW -->
+    <div class="view" id="v-mine">
+      <div class="ph">
+        <div class="w">
+          <h1>My papers</h1>
+          <p>Track review status, read chair feedback, or withdraw a paper before final decisions.</p>
+        </div>
+      </div>
+      <section class="sec">
+        <div class="w">
+          <div id="flash"></div>
+          <form class="toolbar" id="mine-lookup" style="margin-bottom:22px">
+            <div class="search-box" style="max-width:420px">
+              <input id="mine-email" type="email" placeholder="Look up by author email (e.g. ravi.demo@osmania.edu.in)">
+            </div>
+            <button class="btn sm" type="submit">Find my papers</button>
+          </form>
+          <div id="mine"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- CHAIRS & ORGANIZER DESK VIEW -->
+    <div class="view" id="v-chair">
+      <div class="ph">
+        <div class="w ph-row">
+          <div>
+            <h1>Chairs &amp; Organizer Desk</h1>
+            <p>Organizing committee directory, speaker/session management, and paper review workspace.</p>
+          </div>
+          <button class="btn" type="button" data-open-modal="chair">+ Add a chair</button>
+        </div>
+      </div>
+
+      <section class="sec">
+        <div class="w">
+          <div class="sec-head">
+            <div>
+              <h2>Conference Chairs</h2>
+              <p>General, Program, Track, and Organizing Chairs.</p>
+            </div>
+          </div>
+          <div class="card-grid" id="chairs-grid"></div>
+        </div>
+      </section>
+
+      <section class="sec soft">
+        <div class="w">
+          <div class="sec-head">
+            <div>
+              <h2>Chair Review &amp; Management Console</h2>
+              <p>Authenticate to review papers, add speakers/chairs/sessions, and export submissions.</p>
+            </div>
+            <button class="btn alt sm" id="chair-logout" type="button" style="display:none">Lock Desk</button>
+          </div>
+
+          <div id="chair-locked" class="lock-box">
+            <h3>Unlock Organizer Desk</h3>
+            <p style="margin-top:0;color:var(--mut)">Enter the chair passcode (demo passcode: <code>icast2027-chair</code>) or use 1-click demo access.</p>
+            <form id="chair-login-form" style="display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end">
+              <div style="flex:1 1 220px">
+                <label for="chair-pass">Passcode</label>
+                <input id="chair-pass" type="password" value="icast2027-chair" placeholder="Enter chair passcode">
+              </div>
+              <button class="btn" type="submit">Unlock Desk</button>
+              <button class="btn alt" id="demo-unlock-btn" type="button">1-Click Demo Unlock</button>
+            </form>
+          </div>
+
+          <div id="chair-unlocked" style="display:none">
+            <div class="stats-strip" id="tot"></div>
+
+            <div class="admin-tabs" id="admin-tabs">
+              <button class="pill active" type="button" data-tab="papers">Papers Review</button>
+              <button class="pill" type="button" data-tab="speakers">Manage Speakers</button>
+              <button class="pill" type="button" data-tab="chairs">Manage Chairs</button>
+              <button class="pill" type="button" data-tab="conference">Conference &amp; Sessions</button>
+              <button class="pill" type="button" data-tab="directory">Directory &amp; Alerts</button>
+              <button class="pill" type="button" data-tab="registrations">Registrations</button>
+            </div>
+
+            <div id="admin-panel"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="ikat" style="margin-top:-28px;margin-bottom:22px" aria-hidden="true"></div>
+    <div class="w">
+      <span>ICAST 2027 · Hyderabad, Telangana · <span id="footer-venue">HICC Novotel &amp; HITEX</span></span>
+      <span>Full-Stack Node.js &amp; SQLite Backend</span>
+    </div>
+  </footer>
+
+  <!-- REUSABLE ANIMATED MODAL -->
+  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Close modal">&times;</button>
+      <h2 id="modal-title" style="padding-right:36px">Modal</h2>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- TOAST STACK -->
+  <div class="toast-stack" id="toast-stack" aria-live="polite"></div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
